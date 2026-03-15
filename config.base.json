@@ -8,7 +8,12 @@
     "name": "myapp_db"
   },
   "logging": {
-    "level": "info",
+    "level": "debug",
     "format": "json"
+  },
+  "debug": true,
+  "dev_tools": {
+    "hot_reload": true,
+    "verbose_logging": true
   }
 }
